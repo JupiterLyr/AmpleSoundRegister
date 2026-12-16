@@ -2,6 +2,7 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
+#include <QPoint>
 #include <vector>
 
 // 确保 Ui 命名空间的前向声明正确
@@ -16,6 +17,9 @@ public:
     MainWindow(QWidget* parent = nullptr);
     ~MainWindow();
 
+protected:
+    bool eventFilter(QObject* watched, QEvent* event) override;
+
 private:
     void generateKey();
     std::vector<QString> salt = {
@@ -23,6 +27,8 @@ private:
         "XSDAmpleThisIsNewStart!SoundCJ",
     };
     int salt_num = 0;
+    QPoint dragPosition;
+    bool dragging = false;
 
     Ui::MainWindow* ui;
 };

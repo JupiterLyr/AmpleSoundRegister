@@ -1,0 +1,177 @@
+QMainWindow {
+    background-color: #17191d;
+}
+
+QWidget#centralWidget {
+    background-color: #17191d;
+}
+
+QWidget#titleBar {
+    background-color: transparent;
+}
+
+QLabel#dragIcon {
+    padding: 4px;
+}
+
+QLabel {
+    color: #f0e7dc;
+    font-size: 13px;
+}
+
+QLabel#titleLabel {
+    color: #fff4e8;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+QLineEdit,
+QTextEdit {
+    color: #fff4e8;
+    background-color: #24282e;
+    border: 1px solid #4b4f56;
+    border-radius: 6px;
+    padding: 8px;
+    selection-background-color: #f07818;
+}
+
+QLineEdit:focus,
+QTextEdit:focus {
+    border: 1px solid #ff941f;
+}
+
+QPushButton {
+    color: #fff8f0;
+    background-color: #f07818;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 18px;
+    font-weight: 600;
+}
+
+QPushButton:hover {
+    background-color: #ff941f;
+}
+
+QPushButton:pressed {
+    background-color: #c85e0d;
+}
+
+QPushButton:disabled {
+    color: #9c8f84;
+    background-color: #38302a;
+}
+
+QPushButton#closeButton {
+    color: #aebdca;
+    background-color: transparent;
+    border-radius: 6px;
+    padding: 0;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+QPushButton#closeButton:hover {
+    color: #ffffff;
+    background-color: #e4572e;
+}
+
+QRadioButton {
+    color: #f0e7dc;
+    spacing: 7px;
+    padding: 7px 12px;
+    min-height: 18px;
+    background-color: #24282e;
+    border: 1px solid #4b4f56;
+    border-radius: 6px;
+}
+
+QRadioButton:hover {
+    border: 1px solid #ff941f;
+}
+
+QRadioButton::indicator {
+    width: 0px;
+    height: 0px;
+}
+
+QRadioButton:checked {
+    color: #17191d;
+    background-color: #ff941f;
+    border: 1px solid #ffb15a;
+}
+
+QRadioButton:focus,
+QPushButton:focus {
+    outline: none;
+}
+
+QMessageBox {
+    color: #fff4e8;
+    background-color: #20242a;
+    border: 1px solid #4b4f56;
+    border-radius: 8px;
+}
+
+QMessageBox QLabel {
+    color: #fff4e8;
+    background-color: transparent;
+    font-size: 13px;
+}
+
+QMessageBox QPushButton {
+    min-width: 76px;
+    padding: 7px 16px;
+}
+
+QMessageBox QPushButton:focus {
+    outline: none;
+    border: 1px solid #ffb15a;
+}
+
+QScrollBar:vertical {
+    width: 8px;
+    margin: 4px 3px 4px 0;
+    background: transparent;
+}
+
+QScrollBar:horizontal {
+    height: 8px;
+    margin: 0 4px 3px 4px;
+    background: transparent;
+}
+
+QScrollBar::handle:vertical,
+QScrollBar::handle:horizontal {
+    min-width: 24px;
+    min-height: 24px;
+    background: #b8bec5;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical:hover,
+QScrollBar::handle:horizontal:hover {
+    background: #dce1e6;
+}
+
+QScrollBar::handle:vertical:pressed,
+QScrollBar::handle:horizontal:pressed {
+    background: #9fa7b0;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical,
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0;
+    height: 0;
+    border: none;
+    background: none;
+}
+
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical,
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+    background: transparent;
+}

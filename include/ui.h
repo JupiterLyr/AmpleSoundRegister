@@ -4,8 +4,11 @@
 #include <QMainWindow>
 
 class QLineEdit;
+class QLabel;
 class QPushButton;
+class QRadioButton;
 class QTextEdit;
+class QWidget;
 
 namespace Ui {
     class MainWindow {
@@ -14,10 +17,15 @@ namespace Ui {
 
         QLineEdit* softwareInput = nullptr;
         QLineEdit* uidInput = nullptr;
-        QLineEdit* challengeCodeInput = nullptr;
+        QTextEdit* challengeCodeInput = nullptr;
         QTextEdit* keyOutput = nullptr;
+        QWidget* titleBar = nullptr;
+        QLabel* dragIcon = nullptr;
         QPushButton* generateButton = nullptr;
         QPushButton* copyButton = nullptr;
+        QPushButton* closeButton = nullptr;
+        QRadioButton* salt1Radio = nullptr;
+        QRadioButton* salt2Radio = nullptr;
     };
 }
 

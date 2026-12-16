@@ -1,3 +1,8 @@
 <RCC>
-    <qresource prefix="/"/>
+    <qresource prefix="/">
+        <file>resource/icon.ico</file>
+        <file>resource/icon.png</file>
+        <file>resource/styles.qss</file>
+        <file>resource/drag-dots.svg</file>
+    </qresource>
 </RCC>
