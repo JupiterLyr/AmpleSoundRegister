@@ -84,7 +84,7 @@ namespace Ui {
         softwareInput = new QLineEdit(centralWidget);
         softwareInput->setPlaceholderText("Refer to the abbr. in Activator");
         uidInput = new QLineEdit(centralWidget);
-        uidInput->setPlaceholderText("Composed of letters and numbers");
+        uidInput->setPlaceholderText("Composed of lowercase letters and numbers");
         QWidget* saltWidget = new QWidget(centralWidget);
         QHBoxLayout* saltLayout = new QHBoxLayout(saltWidget);
         saltLayout->setContentsMargins(0, 6, 0, 6);

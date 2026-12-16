@@ -22,7 +22,7 @@ protected:
 
 private:
     void generateKey();
-    std::vector<QString> salt = {
+    const std::vector<QString> salt = {
         "AmpleThisIsNewStart!Sound",
         "XSDAmpleThisIsNewStart!SoundCJ",
     };

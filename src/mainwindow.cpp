@@ -10,6 +10,7 @@
 #include <QMouseEvent>
 #include <QPushButton>
 #include <QRadioButton>
+#include <QRegularExpression>
 #include <QTextEdit>
 
 #include "ui.h"
@@ -83,6 +84,16 @@ void MainWindow::generateKey() {
     }
 
     const QString uid = ui->uidInput->text();
+    QRegularExpression re("^[a-z0-9]+$");
+    if (!re.match(uid).hasMatch()) {
+        QMessageBox messageBox(this);
+        messageBox.setIcon(QMessageBox::Critical);
+        messageBox.setText("UID can only contain lowercase letters and numbers!");
+        messageBox.setWindowFlags(Qt::Dialog | Qt::FramelessWindowHint);
+        messageBox.exec();
+        return;
+    }
+
     const QString software = ui->softwareInput->text();
     const QString challengeCode = challengeCodeInput.left(challengeCodeInput.size() - 1)
                                       .split('#').last();
